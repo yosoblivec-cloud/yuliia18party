@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Запрошення на 18-річчя!</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Roboto, sans-serif; }
+        body { background-color: #120207; color: #ffffff; display: flex; flex-direction: column; align-items: center; }
+        .container { max-width: 450px; width: 100%; text-align: center; }
+        
+        .hero-section {
+            background: linear-gradient(180deg, #1f030c 0%, #0d0105 70%, #fff7f2 100%);
+            padding: 40px 20px 60px 20px;
+            min-height: 95vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: center;
+        }
+        h1 { font-size: 3.2rem; font-weight: 900; letter-spacing: -1px; color: #fff; margin-bottom: 5px; text-transform: uppercase; }
+        .subtitle { text-transform: uppercase; letter-spacing: 4px; color: #b13b5c; font-size: 0.9rem; font-weight: 700; }
+        
+        .photo-container { display: flex; gap: 15px; justify-content: center; margin: 40px 0; width: 100%; }
+        .photo-box { 
+            width: 145px; 
+            height: 200px; 
+            background: #260711; 
+            border-radius: 16px; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            border: 2px solid #4a1222; 
+            box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+            overflow: hidden;
+        }
+        .photo-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .summer-section { background-color: #fff7f2; color: #3e2723; padding: 50px 25px; border-bottom: 1px solid #f0e1d7; }
+        h2 { font-size: 1.8rem; margin-bottom: 15px; color: #d85a38; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; }
+        p { font-size: 1.15rem; line-height: 1.6; color: #5d4037; }
+        .date-badge { font-size: 4.5rem; font-weight: 900; color: #d85a38; line-height: 1; margin: 15px 0; letter-spacing: -2px; }
+        .highlight-box { background: #ffebe0; padding: 15px; border-radius: 20px; font-weight: 700; color: #bc4626; display: inline-block; width: 100%; margin-top: 10px; }
+        
+        .rsvp-btn { 
+            display: inline-block; 
+            width: 100%; 
+            background: linear-gradient(135deg, #ff7e5f 0%, #feb47b 100%); 
+            color: #fff; 
+            padding: 20px; 
+            border-radius: 50px; 
+            font-size: 1.25rem; 
+            font-weight: 800; 
+            text-decoration: none; 
+            margin-top: 25px; 
+            text-transform: uppercase;
+            box-shadow: 0 10px 25px rgba(248, 110, 83, 0.4);
+            transition: transform 0.2s;
+        }
+        .rsvp-btn:active { transform: scale(0.97); }
+        .scroll-down { font-size: 0.85rem; color: #8c5866; text-transform: uppercase; letter-spacing: 2px; animation: bounce 2s infinite; font-weight: 600; }
+        @keyframes bounce { 0%, 20%, 50%, 80%, 100% { transform: translateY(0); } 40% { transform: translateY(-10px); } 60% { transform: translateY(-5px); } }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="hero-section">
+            <div>
+                <p class="subtitle">It's my Birthday</p>
+                <h1>Turning 18</h1>
+            </div>
+            
+            <div class="photo-container">
+                <div class="photo-box">
+                    <img src="https://i.ibb.co/zhGzzpp8/w-093dcecb.jpg" alt="Дитяче фото">
+                </div>
+                <div class="photo-box">
+                    <img src="https://i.ibb.co/yFCh7cpR/IMG-1850.jpg" alt="Доросле фото">
+                </div>
+            </div>
+            
+            <p class="scroll-down">Гортай у літо ↓</p>
+        </div>
+
+        <div class="summer-section">
+            <h2>Хеелоу! 🌴</h2>
+            <p>Зовсім скоро мені стукне 18! Запрошую вас розігнати це літо на повну та відсвяткувати мій день народження разом!</p>
+        </div>
+
+        <div class="summer-section">
+            <h2>Коли зустріч? 📅</h2>
+            <div class="date-badge">21.06</div>
+            <p>Неділя, сонце, шашлики — ідеальний час для крутої компанії. Зберігайте дату!</p>
+        </div>
+
+        <div class="summer-section">
+            <h2>Де тусимо? 📍</h2>
+            <div class="highlight-box">с. Гута, озеро 🌊</div>
+            <p style="margin-top: 15px; font-size: 1rem;">Свіже повітря, чиста вода, захід сонця та максимальний релакс.</p>
+            <br><br>
+            <h2>Час ⏰</h2>
+            <p>Точний час зборів повідомлю трохи пізніше. Слідкуйте за повідомленнями!</p>
+        </div>
+
+        <div class="summer-section">
+            <h2>Дрес-код 👙</h2>
+            <p>Все максимально просто і по-літньому:</p>
+            <div class="highlight-box">Щось зручне + купальник ✨</div>
+            <p style="margin-top: 15px; font-size: 1rem;">І, звісно ж, беріть із собою свій найкращий настрій!</p>
+        </div>
+
+        <div class="summer-section" style="padding-bottom: 70px;">
+            <h2>Будеш? 🔥</h2>
+            <p>Будь ласка, підтверди свою присутність, щоб я розраховувала локацію та смаколики!</p>
+            <a href="https://t.me/kgxkfziyd?text=Привіт!%20Я%20буду%20на%20твоєму%2018-річчі%20біля%20озера!%20🔥👙" class="rsvp-btn" target="_blank">
+                Я буду! 🎉
+            </a>
+        </div>
+
+    </div>
+
+</body>
+</html>
+html, body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #120207;
+  display: flex;
+  justify-content: center; /* Центрує контейнер по горизонталі */
+}
+
+.container {
+  max-width: 450px;
+  width: 100%;
+  min-height: 100vh; /* Контейнер завжди на всю висоту екрана */
+  background-color: #120207;
+}
